@@ -169,8 +169,25 @@ and semantic segmentation models.
 
 
 
-## ✉️Contact
-This dataset is provided for academic purposes.
+## 📄 License
+
+[![License: CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+The NavSR dataset is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+You are free to share and adapt the dataset under the following conditions:
+
+- **Attribution** — You must give appropriate credit, provide a link to the license, and indicate if changes were made.
+- **NonCommercial** — You may not use the dataset for commercial purposes.
+- **ShareAlike** — If you distribute adapted materials, you must do so under the same or a compatible license.
+
+This license applies to the released sensor recordings, calibration files, ground-truth trajectories, depth maps, and semantic annotations, unless otherwise specified.
+
+For the full license terms, please refer to the [LICENSE](LICENSE) file.
+
+## ✉️ Contact
+
+For commercial licensing inquiries or other questions regarding the dataset, please contact the corresponding author.
 
 
 ## ✏️Citation
