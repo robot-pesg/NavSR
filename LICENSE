@@ -1,0 +1,25 @@
+## License
+
+The NavSR dataset is licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License
+(CC BY-NC 4.0).
+
+[![License: CC BY-NC 4.0](https://licensebuttons.net/l/by-nc/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc/4.0/)
+
+Users are permitted to share, redistribute, adapt, and build
+upon the dataset for non-commercial purposes, provided that
+appropriate credit is given to the original creators, a link
+to the license is provided, and any modifications are indicated.
+
+The license applies to the released sensor recordings,
+calibration files, ground-truth trajectories, depth maps,
+and semantic annotations, except where otherwise specified.
+
+For commercial licensing inquiries, please contact the
+corresponding author.
+
+If you use NavSR in your research, please cite our accompanying
+publication.
+
+For the full license terms, please refer to the [LICENSE](LICENSE)
+file.
