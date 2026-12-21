@@ -14,6 +14,7 @@
 ## 🌈Data Download
 All sequences can be downloaded from the following links. 
 Both platforms provide the complete dataset. Choose one platform. OneDrive splits the files across two links because of storage limits.
+> **Note:** For more detailed download and usage instructions, please refer to the DATASHEET.md.
 
 - 1️⃣ BaiduYun: [Baidu](https://pan.baidu.com/s/17-IzK49Z2jUOLf9CnDvGkg?pwd=6xh6) (提取码: 6xh6)
 
