@@ -174,19 +174,20 @@ and semantic segmentation models.
 
 ## 📄 License
 
-[![License: CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+The NavSR dataset is licensed under the **[NavSR Dataset License v1.0](LICENSE)**.
 
-The NavSR dataset is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+The following key terms apply:
 
-You are free to share and adapt the dataset under the following conditions:
+- **Non-Commercial Use** — The dataset may be used for non-commercial purposes, including academic research, education, and scientific experiments.
+- **Modification** — Users may modify, annotate, process, and create subsets of the dataset for personal or internal non-commercial research purposes.
+- **Redistribution** — Redistribution of the original dataset, modified versions, or any portion thereof requires prior written permission, except as expressly permitted under the license.
+- **Academic Publications** — Limited portions of the dataset may be included in academic publications, presentations, and other non-commercial research outputs for illustrative or analytical purposes, subject to Section 4.6.
+- **Trained Models** — Public release of trained models, including model weights and checkpoints, is permitted subject to Section 5.
+- **Attribution** — Users must appropriately acknowledge the NavSR dataset and its original authors. For academic publications, citing the official NavSR paper is sufficient.
 
-- **Attribution** — You must give appropriate credit, provide a link to the license, and indicate if changes were made.
-- **NonCommercial** — You may not use the dataset for commercial purposes.
-- **ShareAlike** — If you distribute adapted materials, you must do so under the same or a compatible license.
+For the full terms and conditions, please refer to the [LICENSE](LICENSE) file.
 
-This license applies to the released sensor recordings, calibration files, ground-truth trajectories, depth maps, and semantic annotations, unless otherwise specified.
-
-For the full license terms, please refer to the [LICENSE](LICENSE) file.
+For commercial use, redistribution requests, or other licensing inquiries, please contact [lyzrose@sjtu.edu.cn](mailto:lyzrose@sjtu.edu.cn).
 
 ## ✉️ Contact
 
